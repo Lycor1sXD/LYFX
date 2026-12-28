@@ -1,4 +1,4 @@
-# LYFX v7.1.1 — Modular VRChat VFX Uber-Shader (100% Free)
+# LYFX v7.1.2 — Modular VRChat VFX Uber-Shader (100% Free)
 
 Unified zero-if modular VFX shader suite (`lycor1s/LYFX`) for **Unity 2022.3.22f1 (Built-in RP)** and **any Humanoid VRChat avatar** (plus standalone VRChat worlds).
 
@@ -9,8 +9,9 @@ Unified zero-if modular VFX shader suite (`lycor1s/LYFX`) for **Unity 2022.3.22f
 - **VPM Repository URL:** `https://lycor1sxd.github.io/LYFX/index.json`
 - **Manual `.unitypackage` Download:** [https://github.com/Lycor1sXD/LYFX/releases/latest](https://github.com/Lycor1sXD/LYFX/releases/latest)
 
-## What's New in v7.1.1
-- **Full VRChat SDK 3.5–3.10.6+ Compatibility:** Fixed Unity Safe Mode compile error on projects using VRChat Avatars SDK `3.5.x–3.10.3` by binding `VRCContactReceiver` Material Contact Buffer fields (`writeToMaterials`, `separateShaderParameter`, `shaderTargetRenderers`) safely at runtime via reflection while keeping full Material Contact Buffer support on SDK `3.10.4+`.
+## What's New in v7.1.2
+- **Zero Pink Materials Out-of-the-Box in VPM (`Packages/com.lycor1s.lyfx`) & `.unitypackage`:** Baked all 21 shaders used by the 29 bundled Combo, Trail, Particle, and Demo Scene materials into self-contained `Shaders/BuiltIn/` with portable relative `#include "../..."` paths and v7.1 VR Stereo Optical Lock — every bundled prefab and `LYFX_DemoScene.unity` renders cleanly on first open with 0 broken GUIDs and 0 disk writes needed in read-only `Packages/`.
+- **Full VRChat SDK 3.5–3.10.6+ Compatibility (v7.1.1+):** Safe reflection binding for `VRCContactReceiver` Material Contact Buffer fields so SDK `3.5–3.10.3` compiles with 0 Safe-Mode errors while `3.10.4+` keeps full Material Contact Buffer support.
 
 ## Highlights (v7.1)
 - **One Unified Shader (`lycor1s/LYFX`):** Switch between **3D Surface / Particles / Volumetric Raymarch / Geometry** and **Screen Space FX** at the top of the inspector — only the active pipeline compiles (0% cross-pipeline GPU overhead).
