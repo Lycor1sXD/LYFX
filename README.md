@@ -1,4 +1,4 @@
-# LYFX v7.1 — Modular VRChat VFX Uber-Shader (100% Free)
+# LYFX v7.1.1 — Modular VRChat VFX Uber-Shader (100% Free)
 
 Unified zero-if modular VFX shader suite (`lycor1s/LYFX`) for **Unity 2022.3.22f1 (Built-in RP)** and **any Humanoid VRChat avatar** (plus standalone VRChat worlds).
 
@@ -9,7 +9,10 @@ Unified zero-if modular VFX shader suite (`lycor1s/LYFX`) for **Unity 2022.3.22f
 - **VPM Repository URL:** `https://lycor1sxd.github.io/LYFX/index.json`
 - **Manual `.unitypackage` Download:** [https://github.com/Lycor1sXD/LYFX/releases/latest](https://github.com/Lycor1sXD/LYFX/releases/latest)
 
-## Highlights (v7.1.0)
+## What's New in v7.1.1
+- **Full VRChat SDK 3.5–3.10.6+ Compatibility:** Fixed Unity Safe Mode compile error on projects using VRChat Avatars SDK `3.5.x–3.10.3` by binding `VRCContactReceiver` Material Contact Buffer fields (`writeToMaterials`, `separateShaderParameter`, `shaderTargetRenderers`) safely at runtime via reflection while keeping full Material Contact Buffer support on SDK `3.10.4+`.
+
+## Highlights (v7.1)
 - **One Unified Shader (`lycor1s/LYFX`):** Switch between **3D Surface / Particles / Volumetric Raymarch / Geometry** and **Screen Space FX** at the top of the inspector — only the active pipeline compiles (0% cross-pipeline GPU overhead).
 - **35 Zero-If Modules & 71 Curated Presets** (`38 Screen + 33 Surface`), zero dead shader branches, batched NDMF & VRCSDK Auto-Lock, 0 MB dead VRAM stripping.
 - **VR Stereo Optical Lock (`_VRConvergenceDist`):** Eliminates HMD double vision on Black Hole Lens, Shockwaves, HUD Reticles, Vignettes, and Speedlines across Quest 2/3, Valve Index, and Pico.
@@ -21,7 +24,7 @@ Unified zero-if modular VFX shader suite (`lycor1s/LYFX`) for **Unity 2022.3.22f
 
 ## Requirements
 - Unity `2022.3.22f1` (Built-in Render Pipeline)
-- VRChat Avatars SDK `3.5+` (`3.10.6` tested)
+- VRChat Avatars SDK `3.5+` (`3.10.3` and `3.10.6` tested)
 - Optional (for 1-click Drag & Drop avatar toggles & Auto-Lock): **NDMF** + **Modular Avatar**
 
 ## License
