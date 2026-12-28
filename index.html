@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>lycor1s VPM — LYFX v7.1 Modular VRChat VFX Shader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,600;1,6..96,700&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #070204;
+    --card: #1A070F;
+    --card-border: rgba(255, 77, 109, 0.24);
+    --crimson: #D1102F;
+    --neon: #FF4D6D;
+    --text: #EFE3E1;
+    --muted: #B69DA2;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(circle at 20% 0%, #240610 0%, var(--bg) 55%), var(--bg);
+    color: var(--text);
+    font-family: 'Manrope', system-ui, sans-serif;
+    min-height: 100vh;
+    padding: 48px 20px 64px;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--neon);
+    border: 1px solid var(--card-border); background: rgba(209, 16, 47, 0.10);
+    padding: 6px 14px; border-radius: 999px; margin-bottom: 18px;
+  }
+  h1 {
+    font-family: 'Bodoni Moda', serif; font-style: italic; font-weight: 700;
+    font-size: clamp(40px, 6vw, 62px); line-height: 1.05; letter-spacing: -0.01em;
+    color: var(--text); margin-bottom: 14px;
+  }
+  h1 span { color: var(--neon); }
+  .lead { color: var(--muted); font-size: 17px; max-width: 680px; margin-bottom: 30px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+  .btn-primary {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: linear-gradient(135deg, var(--crimson), #9E0A22);
+    color: #fff; text-decoration: none; font-weight: 700; font-size: 15px;
+    padding: 14px 26px; border-radius: 12px; border: 1px solid rgba(255, 77, 109, 0.55);
+    box-shadow: 0 10px 30px rgba(209, 16, 47, 0.35);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 14px 36px rgba(255, 77, 109, 0.45); }
+  .btn-secondary {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--card); color: var(--text); cursor: pointer; text-decoration: none;
+    font-family: 'Manrope', sans-serif; font-weight: 600; font-size: 14px;
+    padding: 14px 20px; border-radius: 12px; border: 1px solid var(--card-border);
+    transition: border-color .15s ease;
+  }
+  .btn-secondary:hover { border-color: var(--neon); }
+  .url-box {
+    font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--text);
+    background: #12040A; border: 1px solid var(--card-border); border-radius: 10px;
+    padding: 12px 16px; margin-bottom: 34px; word-break: break-all;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--card-border); border-radius: 16px;
+    padding: 26px; margin-bottom: 20px;
+  }
+  .pkg-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 12px; }
+  .pkg-name { font-size: 22px; font-weight: 700; }
+  .badge {
+    font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--neon);
+    background: rgba(255, 77, 109, 0.12); border: 1px solid var(--card-border);
+    padding: 4px 10px; border-radius: 8px;
+  }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 18px; }
+  .feat {
+    background: rgba(7, 2, 4, 0.55); border: 1px solid rgba(255, 77, 109, 0.14);
+    border-radius: 12px; padding: 14px; font-size: 13.5px; color: var(--muted);
+  }
+  .feat strong { display: block; color: var(--text); font-size: 14px; margin-bottom: 4px; }
+  .meta {
+    font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; color: var(--muted);
+    margin-top: 18px; padding-top: 14px; border-top: 1px solid rgba(255, 77, 109, 0.14);
+    word-break: break-all;
+  }
+  footer { margin-top: 32px; font-size: 13px; color: var(--muted); text-align: center; }
+  footer a { color: var(--neon); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">lycor1s &middot; Official VPM / ALCOM Repository &middot; 100% Free</div>
+  <h1><span>LYFX</span> v7.1</h1>
+  <p class="lead">Unified modular zero-if VRChat VFX uber-shader suite for Unity 2022.3.22f1 (Built-in RP) &amp; any Humanoid avatar. Install and auto-update directly inside VRChat Creator Companion (VCC) or ALCOM.</p>
+
+  <div class="cta-row">
+    <a class="btn-primary" href="vcc://vpm/addRepo?url=https://lycor1sxd.github.io/LYFX/index.json">+ Add to VCC / ALCOM</a>
+    <button class="btn-secondary" id="copyBtn" onclick="copyRepoUrl()">Copy VPM Repo URL</button>
+    <a class="btn-secondary" href="https://github.com/Lycor1sXD/LYFX/releases/download/v7.1.0/lycor1s_LYFX_v7.1.unitypackage">Download .unitypackage (14.1 MB)</a>
+    <a class="btn-secondary" href="https://github.com/Lycor1sXD/LYFX/releases">GitHub Releases</a>
+  </div>
+
+  <div class="url-box">
+    <span id="repoUrl">https://lycor1sxd.github.io/LYFX/index.json</span>
+  </div>
+
+  <div class="card">
+    <div class="pkg-head">
+      <div class="pkg-name">com.lycor1s.lyfx</div>
+      <div class="badge">v7.1.0 &middot; Unity 2022.3 &middot; MIT Free</div>
+    </div>
+    <p style="color:var(--muted);font-size:14.5px;">One unified public shader (<code>lycor1s/LYFX</code>) combining 3D Surface / Particles / Raymarch / Geometry and full Screen Space FX &mdash; with automatic dual-root support (<code>Packages/com.lycor1s.lyfx</code> read-only + writable <code>Assets/LYFX_Generated</code>).</p>
+
+    <div class="grid">
+      <div class="feat"><strong>VR Stereo Optical Lock</strong>Eliminates HMD double vision on Black Hole Lens, Shockwaves, HUDs &amp; Vignettes across Quest 3, Valve Index &amp; Pico.</div>
+      <div class="feat"><strong>35 Zero-If Modules &middot; 71 Presets</strong>Curated 38 Screen + 33 Surface presets with zero dead branches and batched NDMF/VRCSDK Auto-Lock.</div>
+      <div class="feat"><strong>Mesh-Surface Particle Spawner</strong>Free 1-Pass / 2-Pass geometry particle spawner right from any mesh surface in a single draw call.</div>
+      <div class="feat"><strong>VRCLV 3.0 &amp; AudioLink 3.1.2</strong>Full VRC Light Volumes 3.0 + dynamic lights + Anti-Blotch GGX, 32-bit Chronotensity &amp; ColorChord.</div>
+      <div class="feat"><strong>Pure-C# GIF &amp; .cube LUT Baker</strong>Drop animated GIFs or .cube grading LUTs straight into Unity with zero external tools.</div>
+      <div class="feat"><strong>74 EN / JA / RU Guidebook</strong>Click [ ? ] on any shader block for plain-language explanations and beginner Quick Tune controls.</div>
+    </div>
+
+    <div class="meta">
+      Package ID: com.lycor1s.lyfx &middot; Version: 7.1.0 &middot; VPM Size: 11.55 MB<br>
+      SHA-256: a55d57637d357a8c6ea56eb4a330b91eecbab1d49008ddd53d570e0e79e68425
+    </div>
+  </div>
+
+  <footer>
+    Built by <a href="https://lycor1s.netlify.app/">lycor1s</a> &middot; <a href="https://github.com/Lycor1sXD/LYFX">GitHub</a> &middot; 100% Free VRChat VFX Suite
+  </footer>
+</div>
+<script>
+function copyRepoUrl() {
+  const url = document.getElementById('repoUrl').textContent.trim();
+  navigator.clipboard.writeText(url).then(() => {
+    const b = document.getElementById('copyBtn');
+    b.textContent = 'Copied!';
+    setTimeout(() => b.textContent = 'Copy VPM Repo URL', 1800);
+  });
+}
+</script>
+</body>
+</html>
