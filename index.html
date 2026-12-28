@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>lycor1s VPM — LYFX v7.1.2 Modular VRChat VFX Shader</title>
+<title>lycor1s VPM — LYFX v7.2.0 Modular VRChat VFX Shader</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@1,6..96,600;1,6..96,700&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
@@ -26,7 +26,7 @@
     padding: 48px 20px 64px;
     line-height: 1.6;
   }
-  .wrap { max-width: 880px; margin: 0 auto; }
+  .wrap { max-width: 900px; margin: 0 auto; }
   .brand {
     display: inline-flex; align-items: center; gap: 10px;
     font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.16em;
@@ -40,7 +40,7 @@
     color: var(--text); margin-bottom: 14px;
   }
   h1 span { color: var(--neon); }
-  .lead { color: var(--muted); font-size: 17px; max-width: 680px; margin-bottom: 30px; }
+  .lead { color: var(--muted); font-size: 17px; max-width: 720px; margin-bottom: 30px; }
   .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
   .btn-primary {
     display: inline-flex; align-items: center; gap: 10px;
@@ -75,7 +75,7 @@
     background: rgba(255, 77, 109, 0.12); border: 1px solid var(--card-border);
     padding: 4px 10px; border-radius: 8px;
   }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 18px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-top: 18px; }
   .feat {
     background: rgba(7, 2, 4, 0.55); border: 1px solid rgba(255, 77, 109, 0.14);
     border-radius: 12px; padding: 14px; font-size: 13.5px; color: var(--muted);
@@ -93,13 +93,13 @@
 <body>
 <div class="wrap">
   <div class="brand">lycor1s &middot; Official VPM / ALCOM Repository &middot; 100% Free</div>
-  <h1><span>LYFX</span> v7.1.2</h1>
-  <p class="lead">Unified modular zero-if VRChat VFX uber-shader suite for Unity 2022.3.22f1 (Built-in RP) &amp; any Humanoid avatar. Works out-of-the-box on VRChat Avatars SDK 3.5 through 3.10.6+ with 100% self-contained demo &amp; combo shaders. Install and auto-update directly inside VRChat Creator Companion (VCC) or ALCOM.</p>
+  <h1><span>LYFX</span> v7.2.0</h1>
+  <p class="lead">Unified modular zero-if VRChat VFX uber-shader suite for Unity 2022.3.22f1 (Built-in RP) &amp; any Humanoid avatar. Ships with 10 upgraded multi-layer 3D VFX combos/trails, 1-Click Quick Add Wizard, World Drop (Drop/Follow) toggle, Live 3D Screen Material Preview, Quest/Android safety strip, and full VRChat SDK 3.5&ndash;3.10.6+ compatibility.</p>
 
   <div class="cta-row">
     <a class="btn-primary" href="vcc://vpm/addRepo?url=https://lycor1sxd.github.io/LYFX/index.json">+ Add to VCC / ALCOM</a>
     <button class="btn-secondary" id="copyBtn" onclick="copyRepoUrl()">Copy VPM Repo URL</button>
-    <a class="btn-secondary" href="https://github.com/Lycor1sXD/LYFX/releases/download/v7.1.2/lycor1s_LYFX_v7.1.2.unitypackage">Download .unitypackage (14.2 MB)</a>
+    <a class="btn-secondary" href="https://github.com/Lycor1sXD/LYFX/releases/download/v7.2.0/lycor1s_LYFX_v7.2.0.unitypackage">Download .unitypackage (14.4 MB)</a>
     <a class="btn-secondary" href="https://github.com/Lycor1sXD/LYFX/releases">GitHub Releases</a>
   </div>
 
@@ -110,22 +110,22 @@
   <div class="card">
     <div class="pkg-head">
       <div class="pkg-name">com.lycor1s.lyfx</div>
-      <div class="badge">v7.1.2 &middot; Unity 2022.3 &middot; MIT Free</div>
+      <div class="badge">v7.2.0 &middot; Unity 2022.3 &middot; MIT Free</div>
     </div>
-    <p style="color:var(--muted);font-size:14.5px;">One unified public shader (<code>lycor1s/LYFX</code>) combining 3D Surface / Particles / Raymarch / Geometry and full Screen Space FX &mdash; with automatic dual-root support (<code>Packages/com.lycor1s.lyfx</code> read-only + writable <code>Assets/LYFX_Generated</code>).</p>
+    <p style="color:var(--muted);font-size:14.5px;">One unified public shader (<code>lycor1s/LYFX</code>) combining 3D Surface / Particles / Raymarch / Geometry and full Screen Space FX &mdash; with self-contained BuiltIn shaders (0 pink VPM materials) and automatic dual-root support.</p>
 
     <div class="grid">
+      <div class="feat"><strong>1-Click Quick Add VFX Wizard</strong>Pick your avatar, choose any of 10 ready 3D Combos or 71 Presets with thumbnails, bone anchor, World Drop &amp; Auto Depth Light in 1 click.</div>
+      <div class="feat"><strong>World Drop (Drop / Follow)</strong>Dedicated Write Defaults OFF FX layer + VRCParentConstraint toggle lets you drop any 3D VFX into world space and walk around it.</div>
+      <div class="feat"><strong>Live 3D Screen Material Preview</strong>Preview GrabPass + _CameraDepthTexture Screen FX live over a 3D studio room right inside the Unity Inspector (3 themes + Animate).</div>
       <div class="feat"><strong>VR Stereo Optical Lock</strong>Eliminates HMD double vision on Black Hole Lens, Shockwaves, HUDs &amp; Vignettes across Quest 3, Valve Index &amp; Pico.</div>
-      <div class="feat"><strong>35 Zero-If Modules &middot; 71 Presets</strong>Curated 38 Screen + 33 Surface presets with zero dead branches and batched NDMF/VRCSDK Auto-Lock.</div>
-      <div class="feat"><strong>Mesh-Surface Particle Spawner</strong>Free 1-Pass / 2-Pass geometry particle spawner right from any mesh surface in a single draw call.</div>
-      <div class="feat"><strong>VRCLV 3.0 &amp; AudioLink 3.1.2</strong>Full VRC Light Volumes 3.0 + dynamic lights + Anti-Blotch GGX, 32-bit Chronotensity &amp; ColorChord.</div>
-      <div class="feat"><strong>Pure-C# GIF &amp; .cube LUT Baker</strong>Drop animated GIFs or .cube grading LUTs straight into Unity with zero external tools.</div>
-      <div class="feat"><strong>74 EN / JA / RU Guidebook</strong>Click [ ? ] on any shader block for plain-language explanations and beginner Quick Tune controls.</div>
+      <div class="feat"><strong>35 Zero-If Modules &middot; 71 Presets</strong>Curated 38 Screen + 33 Surface presets, Mesh-Surface Particle Spawner, VRCLV 3.0 &amp; AudioLink 3.1.2 with batched Auto-Lock.</div>
+      <div class="feat"><strong>Quest Safety &amp; 74-Article Guidebook</strong>Auto-strips PC Screen FX on Android/Quest builds, plus inline [ ? ] plain-language EN / JA / RU help on every shader block.</div>
     </div>
 
     <div class="meta">
-      Package ID: com.lycor1s.lyfx &middot; Version: 7.1.2 &middot; VPM Size: 11.72 MB<br>
-      SHA-256: 67c0b61a8db2e3635cad9c24ebc75ba6ba33de00348d1443c5bec081f10d38b7
+      Package ID: com.lycor1s.lyfx &middot; Version: 7.2.0 &middot; VPM Size: 11.85 MB<br>
+      SHA-256: 732d7b3f35b8eebc3df584bb55e5675be4036cdd9d3a5c3430c13a6ce063cbca
     </div>
   </div>
 

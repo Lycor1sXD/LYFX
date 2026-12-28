@@ -6,6 +6,37 @@
   "packages": {
     "com.lycor1s.lyfx": {
       "versions": {
+        "7.2.0": {
+          "name": "com.lycor1s.lyfx",
+          "displayName": "lycor1s LYFX — Modular VRChat VFX Shader",
+          "version": "7.2.0",
+          "unity": "2022.3",
+          "description": "Free modular zero-if VRChat Screen, 3D Surface, Volumetric Raymarch, Geometry & Particle VFX uber-shader: 35 modules, 71 curated presets (38 Screen + 33 Surface), 10 upgraded multi-layer 3D combos/trails, 1-Click Quick Add VFX Wizard, World Drop (Drop/Follow) toggle, Live 3D Screen Material Preview, VR optical-axis stereo lock, VRCLV 3.0, AudioLink 3.1.2, Mesh-Surface Particle Spawner, 74 EN/JA/RU Guidebook articles, Quest/Android safety strip, self-contained BuiltIn shaders (0 pink VPM materials), and batched NDMF/VRCSDK Auto-Lock.",
+          "author": {
+            "name": "lycor1s",
+            "url": "https://lycor1s.netlify.app/"
+          },
+          "license": "MIT",
+          "keywords": [
+            "vrchat",
+            "vfx",
+            "shader",
+            "screen-fx",
+            "particles",
+            "audiolink",
+            "light-volumes",
+            "raymarching",
+            "modular"
+          ],
+          "vpmDependencies": {},
+          "legacyFolders": {
+            "Assets/lycor1s/LYFX": ""
+          },
+          "url": "https://github.com/Lycor1sXD/LYFX/releases/download/v7.2.0/com.lycor1s.lyfx-7.2.0.zip",
+          "zipSHA256": "732d7b3f35b8eebc3df584bb55e5675be4036cdd9d3a5c3430c13a6ce063cbca",
+          "repo": "https://lycor1sxd.github.io/LYFX/index.json",
+          "documentationUrl": "https://github.com/Lycor1sXD/LYFX"
+        },
         "7.1.2": {
           "name": "com.lycor1s.lyfx",
           "displayName": "lycor1s LYFX — Modular VRChat VFX Shader",
